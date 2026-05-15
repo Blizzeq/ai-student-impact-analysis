@@ -81,6 +81,9 @@ Run the core project checks:
 make verify
 ```
 
+GitHub Actions runs a lighter public CI check on push. `make verify` is the
+full local validation path and also executes both notebooks.
+
 Or run the steps manually:
 
 ```bash
