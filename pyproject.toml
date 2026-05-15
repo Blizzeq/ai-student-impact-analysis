@@ -1,0 +1,81 @@
+[project]
+name = "ai-student-impact-analysis"
+version = "0.1.0"
+description = "Portfolio analysis of GenAI usage, student outcomes, skill retention, and burnout risk."
+readme = "README.md"
+requires-python = ">=3.13"
+license = "MIT"
+authors = [{ name = "Jakub Krasuski" }]
+keywords = [
+    "analytics",
+    "burnout",
+    "education",
+    "generative-ai",
+    "kaggle",
+    "portfolio",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "ipykernel>=6.29.0",
+    "jupyterlab>=4.2.0",
+    "matplotlib>=3.9.0",
+    "numpy>=2.1.0",
+    "pandas>=2.2.0",
+    "pyarrow>=18.0.0",
+    "requests>=2.32.0",
+    "scikit-learn>=1.6.0",
+    "seaborn>=0.13.0",
+    "tabulate>=0.9.0",
+]
+
+[project.urls]
+Repository = "https://github.com/Blizzeq/ai-student-impact-analysis"
+Dataset = "https://www.kaggle.com/datasets/laveshjadon/ai-impact-on-students"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "black>=24.8.0",
+    "mypy>=1.13.0",
+    "pandas-stubs>=3.0.0.260204",
+    "pytest>=8.3.0",
+    "ruff>=0.7.0",
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py313"]
+extend-exclude = "\\.ipynb$"
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+warn_unreachable = true
+warn_unused_configs = true
+
+[[tool.mypy.overrides]]
+module = ["nbformat", "nbformat.*", "seaborn", "sklearn.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ai_student_impact"]

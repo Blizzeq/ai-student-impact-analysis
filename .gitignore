@@ -1,0 +1,17 @@
+.DS_Store
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Keep raw data in this repo for now because the source dataset is CC0 and small.
+data/processed/*
+!data/processed/.gitkeep

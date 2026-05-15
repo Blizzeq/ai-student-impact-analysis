@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this portfolio analysis, please cite the repository."
+title: "AI Tutor or Cheat Code?"
+version: 0.1.0
+date-released: 2026-05-15
+authors:
+  - family-names: Krasuski
+    given-names: Jakub
+license: MIT
+repository-code: "https://github.com/Blizzeq/ai-student-impact-analysis"
+keywords:
+  - educational analytics
+  - generative AI
+  - student outcomes
+  - burnout
+  - portfolio project
